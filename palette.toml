@@ -1,0 +1,117 @@
+schema = 1
+
+[meta]
+name  = "rza"
+dark  = "rza"
+light = "gza"
+
+# Mid-tone accents for terminal-driven tools (k9s)
+[adaptive]
+accent       = "#C77A0A"
+info         = "#0B7285"
+ok           = "#2F9E44"
+warn         = "#C77A0A"
+error        = "#E03131"
+special      = "#A00060"
+grey         = "#808080"
+selection    = "#FFD27A"
+fg_on_accent = "#000000"
+
+# role -> identity color name (shared by both variants)
+[roles]
+accent    = "orange"
+keyword   = "magenta"
+type      = "orange"
+func      = "cyan"
+string    = "green"
+number    = "green"
+constant  = "green"
+comment   = "grey"
+operator  = "magenta"
+variable  = "fg"
+escape    = "yellow"
+error     = "red"
+warning   = "orange"
+added     = "green"
+removed   = "red"
+changed   = "orange"
+directory = "blue"
+
+# ── DARK (rza) ──
+[dark.identity]
+bg      = "#000000"
+fg      = "#FFFFFF"
+grey    = "#8C8785"
+faint   = "#4F4F4F"
+dim     = "#585858"
+orange  = "#FFC636"
+magenta = "#FF66FF"
+cyan    = "#9DEDEA"
+green   = "#4EDF4E"
+yellow  = "#FFFA87"
+red     = "#FF4F7B"
+blue    = "#5F9BFF"   
+
+[dark.ui]
+cursor       = "#CCCCCC"
+cursor_text  = "#000000"
+selection_bg = "#FFC636"
+selection_fg = "#000000"
+
+# bright mirrors normal per hue; slot 3 = orange, slot 11 = true yellow
+[dark.ansi]
+color0  = "#000000"
+color1  = "#FF4F7B"
+color2  = "#4EDF4E"
+color3  = "#FFC636"
+color4  = "#5F9BFF"
+color5  = "#FF66FF"
+color6  = "#9DEDEA"
+color7  = "#DDDDDD"
+color8  = "#8C8785"
+color9  = "#FF4F7B"
+color10 = "#4EDF4E"
+color11 = "#FFFA87"
+color12 = "#5F9BFF"
+color13 = "#FF66FF"
+color14 = "#9DEDEA"
+color15 = "#FFFFFF"
+
+# ── LIGHT (gza) ──
+[light.identity]
+bg      = "#FFFFFF"
+fg      = "#1A1A1A"
+grey    = "#6E6E6E"
+faint   = "#C8C8C8"
+dim     = "#8A8A8A"
+orange  = "#B26A00"
+magenta = "#A00060"
+cyan    = "#0B7285"
+green   = "#1B7A2E"
+yellow  = "#7A5C00"
+red     = "#C1121F"
+blue    = "#0B61A4"
+
+[light.ui]
+cursor       = "#333333"
+cursor_text  = "#FFFFFF"
+selection_bg = "#FFD27A"
+selection_fg = "#000000"
+
+[light.ansi]
+color0  = "#000000"
+color1  = "#C1121F"
+color2  = "#1B7A2E"
+color3  = "#9A6B00"
+color4  = "#0B61A4"
+color5  = "#A00060"
+color6  = "#0B7285"
+color7  = "#3C3C3C"
+color8  = "#6E6E6E"
+color9  = "#C1121F"
+color10 = "#1B7A2E"
+color11 = "#B26A00"
+color12 = "#0B61A4"
+color13 = "#A00060"
+color14 = "#0B7285"
+color15 = "#1A1A1A"
