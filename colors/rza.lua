@@ -9,6 +9,7 @@ if vim.g.colors_name then
   vim.cmd("hi clear")
 end
 vim.o.termguicolors = true
+vim.o.background = "dark"
 vim.g.colors_name = "rza"
 
 -- theme palette
