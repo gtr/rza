@@ -62,6 +62,8 @@ set("Function", { fg = theme.teal })
 -- Tree-sitter groups
 set("@type", { fg = theme.amber })
 set("@keyword", { fg = theme.magenta })
+set("@keyword.type", { fg = theme.magenta })
+set("@lsp.type.keyword", { fg = theme.magenta })
 set("@number", { fg = theme.green })
 set("@variable.builtin", { fg = theme.magenta })
 set("@variable", { fg = theme.fg })
